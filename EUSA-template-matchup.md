@@ -6,7 +6,7 @@
     d. If any dispute of membership should arise, the list registered through the Students’ Association database will be used as the official list. : 3.5.2
     
     
-       a) The Committee may impose sanctions for misconduct on members, based on verifiable evidence collected, taking into account the seriousness of the misconduct with reference to the membership responsibilities and standard code of conduct, any previous warnings, and any mitigating circumstances. When appropriate the following sanctions may be applied:
+       a) The Committee may impose sanctions for misconduct on members, based on verifiable evidence collected, taking into account the seriousness of the misconduct with reference to the membership responsibilities and standard code of conduct, any previous warnings, and any mitigating circumstances. When appropriate the following sanctions may be applied: : 11.1
 
     1. Informal Warning
     2. First Written Warnings will be issued for a minor offence or complaint;
@@ -15,40 +15,40 @@
     5. Edinburgh University Students’ Association (“the Students' Association”') Societies department will be notified upon removal of a member and provided with a copy of the evidence pertaining to the sanctions process and removal. All persons removed from membership may appeal to the Societies' department against such removal.
     
     
-    a. The business of the Society shall be managed by a Committee of Office Bearers. 
-    b. Any full student member of the Society shall be entitled to sit on the Committee.
-    c. The Office Bearers must be members of the Society and a matriculated student of Edinburgh University. 
-    d. All Office Bearers will complete annual online training as outlined by the Activities Team.
+    a. The business of the Society shall be managed by a Committee of Office Bearers. : 4.1
+    b. Any full student member of the Society shall be entitled to sit on the Committee. : 1.3.4
+    c. The Office Bearers must be members of the Society and a matriculated student of Edinburgh University. : 4.3
+    d. All Office Bearers will complete annual online training as outlined by the Activities Team. : 4.3.1
     
-        a. The Committee must consist of a President, Secretary, and Treasurer (the Executive Officers) as a minimum.
-    b. These Office Bearers will be elected at the Annual General Meeting.
-    c. No person may be elected to more than one of these posts simultaneously.
-    
-    
-    a. The President will chair the General Committee and Emergency General Meetings.
-    b. The President is responsible to the Annual General Meeting and the General Committee and is ultimately responsible for the conduct of the Society.
-    c. It is the President’s responsibility to ensure the Society has submitted their annual report, risk assessment and reregistration forms to the Activities Office.
-    d. Should the President resign a new President or Acting President will be voted in at an EGM. 
+        a. The Committee must consist of a President, Secretary, and Treasurer (the Executive Officers) as a minimum. : 4.1
+    b. These Office Bearers will be elected at the Annual General Meeting. : 7.3 / 7.6
+    c. No person may be elected to more than one of these posts simultaneously. : 4.9
     
     
-    a. The Treasurer shall be accountable to the committee and members for the finances of the society. 
-    b. The Treasurer shall keep and prepare Accounts of the Society and provide a provisional budget, as exhaustive as possible, to be presented at the Annual General Meeting. 
-    c.  It is the Treasurer’s responsibility to ensure the annual financial report is complete and submitted along with the society’s annual report. 
-    d. Should the Treasurer resign, a new Treasurer or Acting Treasurer will be voted in at an EGM. 
+    a. The President will chair the General Committee and Emergency General Meetings. : 
+    b. The President is responsible to the Annual General Meeting and the General Committee and is ultimately responsible for the conduct of the Society. : 1.3.1
+    c. It is the President’s responsibility to ensure the Society has submitted their annual report, risk assessment and reregistration forms to the Activities Office. : 1.3.8.1
+    d. Should the President resign a new President or Acting President will be voted in at an EGM. : 7.3
+    
+    
+    a. The Treasurer shall be accountable to the committee and members for the finances of the society. : 6.2 / 6.4
+    b. The Treasurer shall keep and prepare Accounts of the Society and provide a provisional budget, as exhaustive as possible, to be presented at the Annual General Meeting. : 6.4
+    c.  It is the Treasurer’s responsibility to ensure the annual financial report is complete and submitted along with the society’s annual report. : 6.7
+    d. Should the Treasurer resign, a new Treasurer or Acting Treasurer will be voted in at an EGM. : 7.3
         
     
-    a. The Secretary shall be responsible for the administration of the society.
+    a. The Secretary shall be responsible for the administration of the society. : 1.3.2
     b. The Secretary shall also be responsible for any correspondence within or on behalf of the Society and prepare the agendas and the minutes of every committee meeting, AGM and EGM.
-    c. Should the Secretary resign, a new Secretary or Acting Secretary will be voted in at an EGM. 
+    c. Should the Secretary resign, a new Secretary or Acting Secretary will be voted in at an EGM. : 7.3
 
 
-        a. All members of the Society are entitled to attend Annual General Meetings (hereinafter referred to as the AGM).
-    b. It is the responsibility of the Secretary to ensure that members receive at least 14 days written/email notification of the AGM and of elections not held at the AGM.
+        a. All members of the Society are entitled to attend Annual General Meetings (hereinafter referred to as the AGM). : 7.4
+    b. It is the responsibility of the Secretary to ensure that members receive at least 14 days written/email notification of the AGM and of elections not held at the AGM. : 7.6
     c. Motions to be discussed should be presented to the Secretary in advance of the AGM. 
     d. Only fully-matriculated students are entitled to vote at the AGM. 
     e. All Office Bearer roles shall be subject to election annually at the AGM.
     f. All members who are matriculated students of the University of Edinburgh shall be entitled to stand and to vote in elections.
-    h. The quorum shall be shall be (% of your choice) of the membership of the Society.
+    h. The quorum shall be shall be (% of your choice) of the membership of the Society. : 7.1
     
     
         a. The President may call an Extraordinary General Meeting for matters arising in the course of the year which require consideration by members.
@@ -67,9 +67,6 @@
     b. Annual and Financial Reports must be completed and submitted as part of the re-registration process following the AGM in the second semester. 
     
      a. A Society may not register to obtain any legal status, including a limited company or a charitable status. 
-     
-     (a society? well as long as its not ours)
-     
          b. The Society will take all necessary steps to ensure that their meetings, events and socials are accessible to all.
     c. The Society will ensure that it complies with any relevant data protection legislation.
     d. The Society believes that discrimination or harassment, direct or indirect, based on a person’s gender, age (except where it relates to licensing laws), race, skin colour, nationality, religious belief, socio-economic background, disability, HIV status, sexual orientation, gender reassignment, family situation, domestic responsibilities or any other irrelevant distinction, is detrimental to the society, the university and wider society, and will not be tolerated.
