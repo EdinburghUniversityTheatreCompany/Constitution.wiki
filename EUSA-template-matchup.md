@@ -1,9 +1,9 @@
 
 
-    a. Full Membership of the Society is open to all matriculated students of Edinburgh University.
-    b. Membership shall be at least 75% matriculated students of Edinburgh University.
-    c. Full membership lists should be filed with the Activities Office at least once per semester to ensure membership databases are up to date.
-    d. If any dispute of membership should arise, the list registered through the Students’ Association database will be used as the official list. 
+    a. Full Membership of the Society is open to all matriculated students of Edinburgh University : 3.3
+    b. Membership shall be at least 75% matriculated students of Edinburgh University. : 3.1
+    c. Full membership lists should be filed with the Activities Office at least once per semester to ensure membership databases are up to date. : 3.5.1
+    d. If any dispute of membership should arise, the list registered through the Students’ Association database will be used as the official list. : 3.5.2
     
     
        a) The Committee may impose sanctions for misconduct on members, based on verifiable evidence collected, taking into account the seriousness of the misconduct with reference to the membership responsibilities and standard code of conduct, any previous warnings, and any mitigating circumstances. When appropriate the following sanctions may be applied:
